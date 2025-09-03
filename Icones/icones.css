@@ -1,0 +1,29 @@
+.container{
+    background-color: #999;
+    border: 2px dashed blue;
+}
+
+
+.container-sm{
+border: 2px solid red;}
+
+
+.bi.bi-bell{
+    font-size: 50px;
+    color: green;
+    margin: 20;
+    
+}
+
+.bi-arrow-clockwise {
+    font-size: 40px;
+    padding: 0px 15px;
+}
+
+.red{
+    color: red;
+}
+
+.blue{
+    color: blue;
+}
